@@ -11,3 +11,6 @@ path=(
     /Applications/klayout.app/Contents/MacOS
     $path
 )
+
+# Rust (rustup). Skipped when rustup is not installed.
+[[ -f "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"
